@@ -1,0 +1,26 @@
+group,n,median_days,iqr_low,iqr_high
+overall,3723,14,13.0,17.0
+pillar=bedside,244,14.0,13.0,17.0
+pillar=compass,160,14.0,13.0,17.0
+pillar=foundation,308,14.0,13.0,14.0
+pillar=future,104,14.0,12.0,19.5
+pillar=lifeblood,482,14.0,12.0,16.0
+pillar=unclassified,2425,14,13.0,17.0
+band=(none),3604,14.0,13.0,17.0
+band=Band 2,5,14,11.5,14.0
+band=Band 3,10,13.5,10.25,14.0
+band=Band 4,21,13,9.5,14.0
+band=Band 5,13,14,11.5,14.0
+band=Band 6,21,14,14.0,16.0
+band=Band 7,29,13,11.5,14.0
+band=Band 8a,14,14.0,13.0,17.5
+band=Band 8b,4,13.0,10.0,13.75
+band=Band 8c,2,17.0,17.0,17.0
+org_type=acute,2327,14,12.0,14.0
+org_type=ambulance,44,14.0,14.0,17.75
+org_type=arms_length_body,121,14,14.0,16.0
+org_type=community,75,14,13.0,17.0
+org_type=icb,80,14.0,13.0,16.0
+org_type=mental_health,55,14,13.0,14.0
+org_type=other,901,16,13.0,28.0
+org_type=primary_care,120,21.0,17.25,28.0
